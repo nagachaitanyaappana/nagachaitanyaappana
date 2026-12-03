@@ -1,10 +1,10 @@
 <!-- Profile README for @nagachaitanyaappana -->
 
-<h1 align="center">Hi, I'm Naga Chaitanya 👋</h1>
+<h1 align="center">Appana Naga Chaitanya</h1>
 
 <p align="center">
-  <strong>Computer Engineering Student · Aspiring Software Developer</strong><br/>
-  Building practical web applications and learning how reliable software is designed.
+  <strong>Computer Engineering Student · Software Developer</strong><br/>
+  Building practical applications across backend, web and desktop environments.
 </p>
 
 <p align="center">
@@ -18,69 +18,77 @@
 
 ---
 
-## About Me
+## About
 
 - 🎓 Diploma in **Computer Engineering (CME)** at Andhra Polytechnic, Kakinada (2024–2027).
 - 🏢 Completed industrial training at **National Informatics Centre (NIC), Kakinada**.
-- 🧩 Independently developed the **Reports module** for the ITI Admissions Portal, contributing across frontend and backend components.
-- 💻 Interested in backend engineering, full-stack web development, databases and building useful software.
-- 🌱 Currently strengthening my development skills and learning **React.js**.
-- ⚙️ I enjoy understanding existing systems, solving practical problems and improving software step by step.
+- 🧩 Contributed the **Reports Module** to the ITI Admissions group project, working across its frontend and backend.
+- 💻 Interested in backend development, databases, desktop utilities and practical software.
+- ⚙️ I learn by building, testing, troubleshooting and improving real applications.
 
-## Tech Stack
+## Skills
 
-**Languages**
+**Languages & Web**
 
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JSP](https://img.shields.io/badge/JSP-4479A1?style=for-the-badge&logo=java&logoColor=white)
-
 **Backend & Database**
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 
-**Tools**
+**Tools & Platforms**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 
 ## Featured Projects
 
-### [ITI Admissions Portal](https://github.com/nagachaitanyaappana/itiadmissions)
-A web application supporting ITI admission workflows and administrative reporting. During my industrial training at NIC Kakinada, I independently worked on the Reports module across frontend and backend components.
+### [ITI Admissions](https://github.com/nagachaitanyaappana/itiadmissions)
+A multi-module ITI admissions management system built with Spring Boot and PostgreSQL. This was a group project; my contribution was the Reports Module.
 
-**Focus:** Java, Spring Boot, JSP, JavaScript, PostgreSQL
+**Technologies:** Java, Spring Boot, Spring Data JPA, PostgreSQL, REST API, Apache POI, iText 7.
 
-### [The System](https://github.com/nagachaitanyaappana)
-A Spring Boot project that I am rebuilding as a learning project, with an emphasis on backend structure and maintainable application design.
+### [kkdchild](https://github.com/nagachaitanyaappana/kkdchild)
+A complaint registration and tracking application built with a Spring Boot backend.
 
-**Focus:** Java, Spring Boot, PostgreSQL
+**Technologies:** Java, Spring Boot, Spring Security, JWT, PostgreSQL.
 
-### [Building Calculations](https://github.com/nagachaitanyaappana/building_calcs)
-A web-based project built with HTML, CSS and JavaScript.
+### [DevDeck](https://github.com/nagachaitanyaappana/DevDeck)
+A desktop dashboard for managing development projects and working with multi-service application stacks.
+
+**Technologies:** Python, PyQt6, psutil.
+
+### [Websites Dashboard](https://github.com/nagachaitanyaappana/Websites-Dashboard)
+A lightweight website launcher with search, categories, themes and browser-based local storage.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+### [cf — Choose Folder](https://github.com/nagachaitanyaappana/cf)
+A terminal-based directory navigator for Windows, Linux and macOS.
+
+**Technologies:** Python, curses.
 
 ### [Personal Portfolio](https://github.com/nagachaitanyaappana/portfolio)
-My personal portfolio project, focused on presenting my work and development journey.
+My portfolio website, presenting selected projects, skills, education and experience.
 
 ## Industrial Training
 
 **National Informatics Centre (NIC), Kakinada**  
 **15 May 2026 – 20 November 2026**
 
-My training provided hands-on exposure to a multi-module admissions application, its frontend and backend structure, PostgreSQL-backed workflows and administrative reporting.
+Completed industrial training involving a multi-module admissions application, frontend and backend workflows, PostgreSQL-backed features and administrative reporting.
 
-📄 **[Read my Industrial Training & Project Report](docs/industrial-training-report.md)**
+📄 **[Read the Industrial Training & Project Report](docs/industrial-training-report.md)**
 
 ## GitHub Activity
 
@@ -92,5 +100,5 @@ My training provided hands-on exposure to a multi-module admissions application,
 ---
 
 <p align="center">
-  <i>Learning continuously. Building thoughtfully. Improving with every project.</i>
+  <i>Build useful things. Understand how they work. Keep improving.</i>
 </p>
